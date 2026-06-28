@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Awareness - MAPELEAD Training</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e0e0e0;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { color: #e94560; }
+        .warning-box { background: rgba(233, 69, 96, 0.1); border-left: 4px solid #e94560; padding: 15px; margin: 20px 0; }
+        .info-box { background: rgba(46, 213, 115, 0.1); border-left: 4px solid #2ed573; padding: 15px; margin: 20px 0; }
+        .email-example { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 20px; margin: 20px 0; border-radius: 8px; }
+        .red-flag { color: #e94560; font-weight: bold; }
+        ul li { margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎣 Phishing Awareness Module</h1>
+        <p>This module covers how to identify and respond to phishing attacks.</p>
+        <p><a href="../index.html" style="color: #e94560;">← Back to Dashboard</a></p>
+
+        <div class="email-example">
+            <h3>Example Phishing Email - Can You Spot the Red Flags?</h3>
+            <hr>
+            <p><strong>From:</strong> <span class="red-flag">security@amaz0n-security.com</span></p>
+            <p><strong>To:</strong> you@company.com</p>
+            <p><strong>Subject:</strong> <span class="red-flag">URGENT: Your Account Will Be Suspended!</span></p>
+            <hr>
+            <p>Dear <span class="red-flag">Valued Customer</span>,</p>
+            <p>We've detected unusual activity on your account. <span class="red-flag">Click here immediately</span> to verify your information or your account will be permanently suspended within 24 hours.</p>
+            <p><a href="#" style="color: #e94560;">http://amaz0n-security.com/verify</a></p>
+            <p><span class="red-flag">Attachment:</span> Account_Verification_Urgent.pdf.exe</p>
+            <p>Regards,<br>Amazon Security Team</p>
+        </div>
+
+        <div class="warning-box">
+            <h4>🚩 Red Flags in This Email:</h4>
+            <ul>
+                <li>Suspicious domain: amaz0n-security.com (not amazon.com)</li>
+                <li>Urgent/threatening language</li>
+                <li>Generic greeting</li>
+                <li>Double extension file (.pdf.exe)</li>
+                <li>Requests immediate action</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
